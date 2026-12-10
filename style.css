@@ -27,6 +27,12 @@ header {
 }
 
 .logo {
+  .logo img {
+  display: block;
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
   color: #FFFFFF;
   font-size: 25px;
   font-weight: 800;
@@ -173,7 +179,10 @@ footer {
   header {
     flex-direction: column;
   }
-
+  .logo img {
+  width: 62px;
+  height: 62px;
+}
   nav {
     justify-content: center;
     gap: 14px;
